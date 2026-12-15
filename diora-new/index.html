@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#202b2b">
+  <meta name="description" content="Диора NEW: наглядная методичка для менеджера. Корпус, двери, ручки, наполнение и проверка заказа — по шагам.">
+  <title>Диора NEW — шкаф по шагам</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ffc52d'/%3E%3Cpath d='M18 13h28v38H18zM32 13v38M27 29v8M37 29v8' stroke='%23202b2b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="diagrams.js" defer></script>
+  <script src="reference.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home" aria-label="Диора NEW — главная">
+      <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M10 6h20v28H10zM20 6v28M16 18v6M24 18v6"/></svg></span>
+      <span><strong>Диора <em>NEW</em></strong><small>Шкаф по шагам</small></span>
+    </a>
+    <nav aria-label="Разделы методички" id="navigation"></nav>
+    <div class="sidebar-bottom">
+      <span class="sidebar-note">Подсказка под рукой</span>
+      <p>Артикулы становятся понятнее, когда видишь детали.</p>
+      <a href="#glossary" class="text-link">Открыть словарь</a>
+    </div>
+    <div class="sidebar-signature">ЭЛЬБА МЕБЕЛЬ <span>Учебная методичка</span></div>
+  </aside>
+  <button class="nav-scrim" id="nav-scrim" aria-label="Закрыть меню" hidden></button>
+  <div class="workspace">
+    <header class="topbar">
+      <button class="icon-button menu-button" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <div class="breadcrumb"><span>Методичка</span><span class="crumb-divider">/</span><strong id="current-section">Начало</strong></div>
+      <div class="topbar-actions">
+        <a href="#glossary" class="search-link" aria-label="Найти артикул"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>Найти артикул</span></a>
+        <div class="download-menu">
+          <button type="button" class="pdf-link download-toggle" id="download-toggle" aria-expanded="false" aria-controls="download-options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v5h14v-5"/></svg><span>Скачать</span></button>
+          <div class="download-options" id="download-options" hidden>
+            <a href="assets/DioraNEW_shpargalka.pdf" download>Скачать PDF</a>
+            <a href="assets/DioraNEW_shpargalka.docx" download>Скачать Word (.docx)</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer"><span>Диора NEW · Помощник менеджера</span><a href="assets/DioraNEW_nomenclature.pdf" target="_blank" rel="noopener">Открыть номенклатуру</a></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <noscript><div class="noscript">Для интерактивной методички нужен JavaScript. <a href="assets/DioraNEW_shpargalka.pdf">Открыть версию в PDF</a></div></noscript>
+</body>
+</html>
